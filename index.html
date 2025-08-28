@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Flex box and Grid Example</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+    <h1>My Responsive Site</h1>
+    <div>
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="#"><a href="home.html">HOME</a></a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+   </div>
+  </header>
+
+  <main class="main-content">
+    <section class="intro">
+      <h2>Welcome</h2>
+      <p>This is a sample page demonstrating Flexbox, Grid, and media queries.</p>
+    </section>
+
+    <section class="grid-gallery">
+      <div class="card">Item 1</div>
+      <div class="card">Item 2</div>
+      <div class="card">Item 3</div>
+      <div class="card">Item 4</div>
+    
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Responsive Demo</p>
+  </footer>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ========== Header ========== */
+.site-header {
+  background-color: #333;
+  color: #fff;
+  padding: 1rem;
+}
+
+.site-header h1 {
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-list a {
+  color: #fff;
+  font-weight: bold;
+}
+
+/* ========== Main Content ========== */
+.main-content {
+  padding: 2rem;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* ========== Grid Section ========== */
+.grid-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+.card{
+
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* ========== Footer ========== */
+.site-footer {
+  background-color: #333;
+  color: #f4f4f4;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* ========== Responsive Design ========== */
+
+/* Tablet breakpoint */
+@media (max-width: 768px) {
+  .nav-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .intro {
+    padding: 0 1rem;
+  }
+
+}
+
+/* Mobile breakpoint */
+@media (max-width: 480px) {
+  .grid-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+}
+  </style>
+
+</body>
+</html>
